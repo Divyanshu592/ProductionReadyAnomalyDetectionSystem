@@ -1,0 +1,14 @@
+.git
+__pycache__
+*.pyc
+.venv
+venv
+.pytest_cache
+artifacts/*.keras
+artifacts/*.h5
+artifacts/*.pkl
+artifacts/*.json
+logs
+*.log
+.idea
+.vscode
